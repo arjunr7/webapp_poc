@@ -1,7 +1,7 @@
 import pytest
 from django.conf import settings
-from django.db import connection
 from django.contrib.auth.models import User
+from django.db import connection
 
 def test_settings_loaded():
     assert settings.ROOT_URLCONF == "config.urls"
