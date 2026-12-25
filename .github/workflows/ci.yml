@@ -30,7 +30,7 @@ jobs:
     env:
       POSTGRES_DB: coffee
       POSTGRES_USER: coffee
-      POSTGRES_PASSWORD: ci-only-passwo
+      POSTGRES_PASSWORD: ci-only-password
       POSTGRES_HOST: localhost
       POSTGRES_PORT: "5432"
 
