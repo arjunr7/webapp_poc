@@ -17,7 +17,7 @@ jobs:
         image: postgres:17
         env:
           POSTGRES_DB: coffee
-          POSTGRES_USER: user1
+          POSTGRES_USER: coffee
           POSTGRES_PASSWORD: ci-only-password
         ports:
           - 5432:5432
