@@ -33,6 +33,7 @@ jobs:
       POSTGRES_PASSWORD: ci-only-password
       POSTGRES_HOST: localhost
       POSTGRES_PORT: "5432"
+      SECRET_KEY: ci-only-not-a-real-secret
 
     steps:
       - uses: actions/checkout@v7
